@@ -1,0 +1,18 @@
+{
+  "header": {
+    "logo": "qiankun 微前端 Demo",
+    "welcome": "欢迎使用"
+  },
+  "menu": {
+    "home": "首页",
+    "user": "用户管理",
+    "product": "产品管理",
+    "settings": "系统设置"
+  },
+  "language": {
+    "switch": "切换语言",
+    "zh": "中文",
+    "en": "English"
+  }
+}
+
